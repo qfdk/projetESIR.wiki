@@ -8,10 +8,10 @@ Lien 1 : [Create a mosaic out of several input videos](https://trac.ffmpeg.org/w
 
 Lien 2 : [Gstreamer cheat sheet](http://wiki.oz9aec.net/index.php/Gstreamer_cheat_sheet#Text_Overlay)
 
-Lien 3 : [http://stephane.lavirotte.com/perso/rov/video_streaming_pi2.html](http://stephane.lavirotte.com/perso/rov/video_streaming_pi2.html)
+Lien 3 : [Comparaison des solutions de vidéo-streaming sur Raspberry Pi 2](http://stephane.lavirotte.com/perso/rov/video_streaming_pi2.html)
 
-Lien 4 : [http://www.linux-projects.org/modules/sections/index.php?op=viewarticle&artid=16#example17](http://www.linux-projects.org/modules/sections/index.php?op=viewarticle&artid=16#example17)
+Lien 4 : [Example 17 : Webinars and Video Conferences in Full HD with the Janus WebRTC Gateway](http://www.linux-projects.org/modules/sections/index.php?op=viewarticle&artid=16#example17)
 
 Lien 5 : [Building a Raspberry Pi 2 WebRTC camera](http://www.rs-online.com/designspark/electronics/blog/building-a-raspberry-pi-2-webrtc-camera)
 
-Lien 6 : [https://github.com/meetecho/janus-gateway](https://github.com/meetecho/janus-gateway)
+Lien 6 : [Github : Janus WebRTC Gateway](https://github.com/meetecho/janus-gateway)
