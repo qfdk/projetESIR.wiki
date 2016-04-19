@@ -1,5 +1,7 @@
 # WIKI Star
 
+# **Project 2: Using a set of raspberry PI to compose, record,encode and stream a set of camera streams.**
+
 ## Liens importants
 
 Lien 1 : [https://trac.ffmpeg.org/wiki/Create%20a%20mosaic%20out%20of%20several%20input%20videos](https://trac.ffmpeg.org/wiki/Create%20a%20mosaic%20out%20of%20several%20input%20videos)
