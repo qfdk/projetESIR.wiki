@@ -1,6 +1,6 @@
 # WIKI Star
 
-# **Project 2: Using a set of raspberry PI to compose, record,encode and stream a set of camera streams.**
+# Project 2: Using a set of raspberry PI to compose, record,encode and stream a set of camera streams.
 
 ## Liens importants
 
