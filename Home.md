@@ -17,3 +17,27 @@ Lien 5 : [Building a Raspberry Pi 2 WebRTC camera](http://www.rs-online.com/desi
 Lien 6 : [Github : Janus WebRTC Gateway](https://github.com/meetecho/janus-gateway)
 
 Video 1 : [Webcam server Raspberry Pi](https://www.youtube.com/watch?v=1yGi7_bWbFU)
+
+
+## Tâches
+
+
+### Partie 1
+
+#### Camera -> Rasp 
+
+* Découvrir caméra
+* Récupérer le flux provenant de la caméra
+* Envoyer le flux sur le client
+
+#### Client (Partie graphique)
+
+* Montage vidéo web
+
+#### VM (Partie non-graphique) : attention à la CPU et la RAM
+
+Technologie au choix : Java, NodeJS.
+
+* Décodage du format
+* Recevoir le flux
+* Envoyer flux aux clients
