@@ -21,9 +21,6 @@ Video 1 : [Webcam server Raspberry Pi](https://www.youtube.com/watch?v=1yGi7_bWb
 
 ## Tâches
 
-
-### Partie 1
-
 #### Camera -> Rasp 
 
 * Découvrir caméra
